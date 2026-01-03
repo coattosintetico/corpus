@@ -9,7 +9,7 @@ from pathlib import Path
 
 import anthropic
 
-from notes import Note
+from .notes import Note
 
 logger = logging.getLogger(__name__)
 

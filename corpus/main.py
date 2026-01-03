@@ -12,9 +12,9 @@ from pathlib import Path
 
 import typer
 
-import llm
-from config import load_config
-from notes import Note, fetch_notes, filter_by_tag, parse_frontmatter, extract_tags
+from . import llm
+from .config import load_config
+from .notes import Note, fetch_notes, filter_by_tag, parse_frontmatter, extract_tags
 
 app = typer.Typer(
     name="corpus",

@@ -31,10 +31,15 @@ class Config(BaseModel):
 def find_config_file() -> Path | None:
     """
     Find corpus.toml in order of precedence:
-    1. Current directory (vault root)
-    2. ~/.config/corpus/corpus.toml
+    1. Repo root (relative to this package) - for editable installs
+    2. Current directory
+    3. ~/.config/corpus/corpus.toml
     """
+    # __file__ is corpus/config.py, go up twice to reach repo root
+    repo_root = Path(__file__).parent.parent
+
     locations = [
+        repo_root / "corpus.toml",
         Path.cwd() / "corpus.toml",
         Path.home() / ".config" / "corpus" / "corpus.toml",
     ]

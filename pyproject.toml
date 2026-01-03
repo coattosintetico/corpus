@@ -13,6 +13,9 @@ dependencies = [
     "typer>=0.21.0",
 ]
 
+[project.scripts]
+corpus = "corpus.main:app"
+
 [tool.ruff]
 # default one (88) seems a little bit tighter for me
 line-length = 120
