@@ -1,0 +1,13 @@
+---
+alwaysApply: true
+---
+
+KISS: Keep It Simple, Stupid. 
+
+Always use docstrings to type hint and explain the code you write.
+
+Less code is better. We can cover exceptions later on. Premature optimization is the root of all evil.
+
+Avoid bloat at all times.
+
+When writing new code to a file, if you see some inconsistencies or errors feel free to correct them up.

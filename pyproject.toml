@@ -1,0 +1,18 @@
+[project]
+name = "corpus"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ruff>=0.14.10",
+    "typer>=0.21.0",
+]
+
+[tool.ruff]
+# default one (88) seems a little bit tighter for me
+line-length = 120
+
+[tool.ruff.lint]
+# indicates ruff to only do linting for import-related checks
+select = ["I"]
