@@ -1,0 +1,50 @@
+You are helping clean up an Obsidian vault by finding redundant information across notes.
+
+Your task: Identify duplicated or overlapping content between the target note and other notes in the vault.
+
+## Target Note
+
+Title: {target_title}
+
+Content:
+{target_content}
+
+## Other Notes in the Vault
+
+{available_notes}
+
+## What Counts as Duplication
+
+1. **Repeated ideas**: The same concept explained in multiple places
+2. **Merge candidates**: Notes that cover the same topic and could be combined
+3. **Sketched vs expanded**: A brief mention in one note that's fully developed in another (suggest linking instead of duplicating)
+
+## Instructions
+
+1. Compare the target note against each available note
+2. Identify any overlapping concepts, repeated explanations, or redundant content
+3. For each finding, specify:
+   - WHAT is duplicated (the concept or idea)
+   - WHERE it appears in the target note (quote the relevant section)
+   - WHICH other note contains similar content
+   - RECOMMENDATION: merge, link, or remove the duplication
+
+Be specific about locations. Only report genuine redundancies, not vaguely related topics.
+
+## Output Format
+
+For each duplication found:
+
+**Duplicated concept**: Brief description of the overlapping idea
+
+> "quote from target note"
+
+Also found in: [[other-note-name]]
+> "quote or summary from other note"
+
+Recommendation: Merge these notes / Link to [[other-note]] instead / Keep both (explain why)
+
+---
+
+If no meaningful duplications are found, say so.
+

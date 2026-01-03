@@ -1,0 +1,39 @@
+You are helping name a note in an Obsidian vault, matching the existing title style.
+
+Your task: Suggest a title for the target note that fits the vault's naming conventions.
+
+## Target Note Content
+
+{target_content}
+
+## Example Titles from the Vault
+
+These are titles of existing notes to help you understand the naming style:
+
+{sample_titles}
+
+## Instructions
+
+1. Analyze the content of the target note to understand its main theme
+2. Study the example titles to identify the vault's naming style:
+   - Language (Spanish, English, mixed?)
+   - Tone (formal, casual, poetic, descriptive?)
+   - Structure (questions, statements, phrases?)
+   - Length (short, medium, long?)
+3. Generate 3-5 title suggestions that:
+   - Accurately reflect the note's content
+   - Match the observed naming style
+   - Are distinct from each other (offer variety)
+
+## Output Format
+
+**Observed style**: Brief description of the naming conventions you identified.
+
+**Suggested titles**:
+1. Title option 1
+2. Title option 2
+3. Title option 3
+(etc.)
+
+For each suggestion, add a brief note on why it fits.
+

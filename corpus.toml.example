@@ -1,0 +1,19 @@
+# corpus configuration
+# Copy this file to corpus.toml and adjust values
+
+# Path to your Obsidian vault (required)
+vault = "/path/to/your/obsidian/vault"
+
+# Default LLM model (optional, defaults to claude-sonnet-4-20250514)
+model = "claude-sonnet-4-20250514"
+
+# Default tag filter (optional, used when --tag is not specified)
+# default_tag = "reflexiones"
+
+# Directories/files to exclude when fetching notes (optional)
+exclude = [
+  ".obsidian",
+  "attachments",
+  "templates",
+]
+

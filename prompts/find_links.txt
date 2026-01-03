@@ -1,0 +1,38 @@
+You are helping enrich an Obsidian vault by finding notes that could be linked from the given note.
+
+Your task: Suggest contextual links that would enrich the target note, Wikipedia-style. Links should appear in-text where they add value by connecting related ideas.
+
+## Target Note
+
+Title: {target_title}
+
+Content:
+{target_content}
+
+## Available Notes to Link
+
+These are the notes you can suggest linking to:
+
+{available_notes}
+
+## Instructions
+
+1. Read the target note carefully
+2. Identify concepts, ideas, or phrases that could benefit from linking to another note
+3. For each suggestion, specify:
+   - WHERE in the text the link should go (quote the relevant phrase)
+   - WHICH note to link to (use the exact note name for wikilinks)
+   - WHY this link adds value (brief explanation)
+
+Only suggest links that genuinely enrich the content. Don't force links where they don't add value.
+
+## Output Format
+
+For each suggestion:
+
+> "quoted phrase from target note"
+→ Link to: [[note-name]]
+Reason: Brief explanation of why this connection is valuable.
+
+If no meaningful links are found, say so.
+

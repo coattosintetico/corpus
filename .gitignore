@@ -11,3 +11,6 @@ wheels/
 
 # Variables
 .env
+
+# User config (contains vault paths)
+corpus.toml
